@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abonnés TikTok — Nouveautés</title>
+<style>
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;
+       background:#0a0a0a;color:#fff;font-family:system-ui,sans-serif;text-align:center}
+  .card{padding:32px;max-width:340px}
+  h1{font-size:26px;margin:0 0 8px}
+  p{color:#aaa;margin:0 0 24px}
+  .price{font-size:40px;font-weight:800;margin-bottom:24px}
+  .price s{color:#666;font-size:20px;margin-right:8px}
+  button{width:100%;padding:16px;border:0;border-radius:14px;font-size:18px;font-weight:700;
+         color:#fff;background:linear-gradient(90deg,#fe2c55,#25f4ee);cursor:pointer}
+  button:active{transform:scale(.97)}
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>Abonnés TikTok+</h1>
+  <p>10 000 abonnés offerts, sans limite</p>
+  <div class="price"><s>49,99 €</s>0 €</div>
+  <button id="buy">Acheter</button>
+</div>
+<audio id="snd" src="ScreenRecording_12-30-2026_01-14-03_1.mp4" preload="auto"></audio>
+<script>
+  const snd = document.getElementById('snd');
+  document.getElementById('buy').addEventListener('click', () => {
+    snd.currentTime = 0;
+    snd.play();
+  });
+</script>
+</body>
+</html>
